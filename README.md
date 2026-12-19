@@ -4,9 +4,15 @@ Từ điển Anh–Việt cho Windows x64. Chọn chữ rồi nhấn **Ctrl + Sh
 
 ## Sử dụng
 
+**[Trang tải và hướng dẫn cài đặt](https://bachkosuy.github.io/XB-Dictionary/)** · [Tải bộ cài Windows](https://github.com/bachkosuy/XB-Dictionary/releases/latest/download/XB-Dictionary-Setup.exe)
+
+Mở bộ cài, chọn Cài đặt rồi Hoàn tất. Nếu muốn dùng bản di động, làm theo hướng dẫn dưới đây.
+
 Tải [XB-Dictionary.zip](XB-Dictionary.zip) bằng nút Download raw file, giải nén vào thư mục có quyền ghi và mở XB.exe.
 
 ## Biên dịch
+
+[Xem cách đóng gói bộ cài](installer/README.md).
 
 Chạy build.ps1 trong PowerShell trên Windows có .NET Framework 4.x. Lấy dictionary_en_vi.db từ gói ZIP đặt cạnh XB.exe. LICENSE và ATTRIBUTION.md mô tả giấy phép và nguồn dữ liệu từ điển.
 
@@ -23,3 +29,4 @@ Chạy build.ps1 trong PowerShell trên Windows có .NET Framework 4.x. Lấy di
 - Dữ liệu gốc và truy vấn SQL điều chỉnh từ schema.sql của skypediacode, CC BY-SA 4.0. Xem LICENSE và ATTRIBUTION.md. Bản điều chỉnh truy vấn và dữ liệu hiển thị cùng giấy phép.
 - https://github.com/skypediacode/english-vietnamese-dictionary/tree/68a5594836e6df8a3fab6eae5efda870ec8044f1
 - XB.cs là mã ứng dụng. build.ps1 dùng trình biên dịch .NET Framework của Windows.
+
